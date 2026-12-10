@@ -2819,11 +2819,11 @@
         "id": 257,
         "name": "TURKUVAZ MEDYA YAYIN HİZMETLERİ ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
-        "license_type": "SDHD",
+        "license_type": "HD",
         "lisence_detail": "Tematik (Haber)",
         "broadcast_branding": "A HABER",
-        "start_date": "",
-        "end_date": "20.08.2025",
+        "start_date": "20.08.2025",
+        "end_date": "20.08.2035",
         "address": ""
     },
     {
