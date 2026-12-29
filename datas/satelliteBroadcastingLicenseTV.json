@@ -619,11 +619,11 @@
         "id": 57,
         "name": "DİNAMİK RADYO TELEVİZYON ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
-        "license_type": "SDHD",
+        "license_type": "HD",
         "lisence_detail": "Genel",
         "broadcast_branding": "24",
-        "start_date": "",
-        "end_date": "25.08.2021",
+        "start_date": "25.08.2021",
+        "end_date": "24.08.2031",
         "address": ""
     },
     {
