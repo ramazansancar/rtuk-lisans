@@ -586,11 +586,11 @@
         "id": 54,
         "name": "DEMİRÖREN TV RADYO YAYINCILIK YAPIMCILIK ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
-        "license_type": "SDHD",
+        "license_type": "HD",
         "lisence_detail": "Genel",
         "broadcast_branding": "KANAL D",
-        "start_date": "",
-        "end_date": "18.09.2021",
+        "start_date": "18.09.2021",
+        "end_date": "18.09.2031",
         "address": ""
     },
     {
@@ -2509,6 +2509,17 @@
     },
     {
         "id": 229,
+        "name": "TOPRAKLAR RADYO TELEVİZYON ANONİM ŞİRKETİ",
+        "license": "Uydu Tv",
+        "license_type": "HD",
+        "lisence_detail": "Genel",
+        "broadcast_branding": "toprak tarım",
+        "start_date": "24.12.2026",
+        "end_date": "24.12.2036",
+        "address": ""
+    },
+    {
+        "id": 230,
         "name": "TRİTON TELEVİZYON YAYINCILIK ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2519,7 +2530,7 @@
         "address": ""
     },
     {
-        "id": 230,
+        "id": 231,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2530,7 +2541,7 @@
         "address": ""
     },
     {
-        "id": 231,
+        "id": 232,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2541,7 +2552,7 @@
         "address": ""
     },
     {
-        "id": 232,
+        "id": 233,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2552,7 +2563,7 @@
         "address": ""
     },
     {
-        "id": 233,
+        "id": 234,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2563,7 +2574,7 @@
         "address": ""
     },
     {
-        "id": 234,
+        "id": 235,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2574,7 +2585,7 @@
         "address": ""
     },
     {
-        "id": 235,
+        "id": 236,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SD",
@@ -2585,7 +2596,7 @@
         "address": ""
     },
     {
-        "id": 236,
+        "id": 237,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2596,7 +2607,7 @@
         "address": ""
     },
     {
-        "id": 237,
+        "id": 238,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2607,7 +2618,7 @@
         "address": ""
     },
     {
-        "id": 238,
+        "id": 239,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2618,7 +2629,7 @@
         "address": ""
     },
     {
-        "id": 239,
+        "id": 240,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2629,7 +2640,7 @@
         "address": ""
     },
     {
-        "id": 240,
+        "id": 241,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2640,7 +2651,7 @@
         "address": ""
     },
     {
-        "id": 241,
+        "id": 242,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2651,7 +2662,7 @@
         "address": ""
     },
     {
-        "id": 242,
+        "id": 243,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2662,7 +2673,7 @@
         "address": ""
     },
     {
-        "id": 243,
+        "id": 244,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2673,7 +2684,7 @@
         "address": ""
     },
     {
-        "id": 244,
+        "id": 245,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2684,7 +2695,7 @@
         "address": ""
     },
     {
-        "id": 245,
+        "id": 246,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2695,7 +2706,7 @@
         "address": ""
     },
     {
-        "id": 246,
+        "id": 247,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2706,7 +2717,7 @@
         "address": ""
     },
     {
-        "id": 247,
+        "id": 248,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2717,7 +2728,7 @@
         "address": ""
     },
     {
-        "id": 248,
+        "id": 249,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2728,7 +2739,7 @@
         "address": ""
     },
     {
-        "id": 249,
+        "id": 250,
         "name": "TRT TÜRKİYE RADYO-TELEVİZYON KURUMU GENEL MÜDÜRLÜĞÜ",
         "license": "Uydu Tv",
         "license_type": "4K",
@@ -2739,7 +2750,7 @@
         "address": ""
     },
     {
-        "id": 250,
+        "id": 251,
         "name": "TRT TÜRKİYE RADYO-TELEVİZYON KURUMU GENEL MÜDÜRLÜĞÜ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2750,7 +2761,7 @@
         "address": ""
     },
     {
-        "id": 251,
+        "id": 252,
         "name": "TURA RADYO TELEVİZYON YAYINCILIK ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2761,7 +2772,7 @@
         "address": ""
     },
     {
-        "id": 252,
+        "id": 253,
         "name": "TURKUVAZ EKONOMİ TELEVİZYON YAYINCILIĞI ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2772,7 +2783,7 @@
         "address": ""
     },
     {
-        "id": 253,
+        "id": 254,
         "name": "TURKUVAZ AKTİF TELEVİZYON PRODÜKSİYON ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2783,7 +2794,7 @@
         "address": ""
     },
     {
-        "id": 254,
+        "id": 255,
         "name": "TURKUVAZ ATV TELEVİZYON PRODÜKSİYON ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2794,7 +2805,7 @@
         "address": ""
     },
     {
-        "id": 255,
+        "id": 256,
         "name": "TURKUVAZ GÖRSEL VE İŞİTSEL İLETİŞİM ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2805,7 +2816,7 @@
         "address": ""
     },
     {
-        "id": 256,
+        "id": 257,
         "name": "TURKUVAZ İZMİR TELEVİZYON PRODÜKSİYON VE RADYOCULUK ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2816,7 +2827,7 @@
         "address": ""
     },
     {
-        "id": 257,
+        "id": 258,
         "name": "TURKUVAZ MEDYA YAYIN HİZMETLERİ ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2827,7 +2838,7 @@
         "address": ""
     },
     {
-        "id": 258,
+        "id": 259,
         "name": "TURKUVAZ TELEVİZYON VE RADYO İŞLETMECİLİĞİ ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2838,7 +2849,7 @@
         "address": ""
     },
     {
-        "id": 259,
+        "id": 260,
         "name": "TURKUVAZ TV HİZMETLERİ ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2849,7 +2860,7 @@
         "address": ""
     },
     {
-        "id": 260,
+        "id": 261,
         "name": "TURKUVAZ YAYIN HİZMETLERİ VE TİCARET ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2860,7 +2871,7 @@
         "address": ""
     },
     {
-        "id": 261,
+        "id": 262,
         "name": "TURKUVAZ YENİ ASIR TELEVİZYON PRODÜKSİYON ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2871,7 +2882,7 @@
         "address": ""
     },
     {
-        "id": 262,
+        "id": 263,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2882,7 +2893,7 @@
         "address": ""
     },
     {
-        "id": 263,
+        "id": 264,
         "name": "TVDEN YAYIN REKLAMCILIK ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "SD",
@@ -2893,7 +2904,7 @@
         "address": ""
     },
     {
-        "id": 264,
+        "id": 265,
         "name": "ULUSAL KANAL İLETİŞİM HİZMETLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "SD",
@@ -2904,7 +2915,7 @@
         "address": ""
     },
     {
-        "id": 265,
+        "id": 266,
         "name": "URFA TV KÜLTÜR SANAT REKLAM VE YAYINCILIK TİCARET ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "SD",
@@ -2915,7 +2926,7 @@
         "address": ""
     },
     {
-        "id": 266,
+        "id": 267,
         "name": "UZAY RADYO TELEVİZYON GAZETECİLİK REKLAM TANITIM BASIM YAPIM YAYINCILIK VE DAĞITIM TİCARET ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "SD",
@@ -2926,7 +2937,7 @@
         "address": ""
     },
     {
-        "id": 267,
+        "id": 268,
         "name": "UZMAN AJANS SANAYİ VE TİCARET ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2937,7 +2948,7 @@
         "address": ""
     },
     {
-        "id": 268,
+        "id": 269,
         "name": "VADİ TELEVİZYON YAYINCILIK VE PRODÜKSİYON ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2948,7 +2959,7 @@
         "address": ""
     },
     {
-        "id": 269,
+        "id": 270,
         "name": "VAKIF MEDYA SANAT RADYO TELEVİZYON ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -2959,7 +2970,7 @@
         "address": ""
     },
     {
-        "id": 270,
+        "id": 271,
         "name": "VARLIK HABER RADYO TELEVİZYON YAYINCILIK İLETİŞİM VE TİCARET ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2970,7 +2981,7 @@
         "address": ""
     },
     {
-        "id": 271,
+        "id": 272,
         "name": "VARLIK RADYO TELEVİZYON YAYINCILIK İLETİŞİM VE TİCARET ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2981,7 +2992,7 @@
         "address": ""
     },
     {
-        "id": 272,
+        "id": 273,
         "name": "VENÜS TELEVİZYON YAYINCILIK ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -2992,7 +3003,7 @@
         "address": ""
     },
     {
-        "id": 273,
+        "id": 274,
         "name": "VİP YAYINCILIK VE REKLAMCILIK ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "SD",
@@ -3003,7 +3014,7 @@
         "address": ""
     },
     {
-        "id": 274,
+        "id": 275,
         "name": "VUSLAT RADYO VE TELEVİZYON YAYINCILIK ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -3014,7 +3025,7 @@
         "address": ""
     },
     {
-        "id": 275,
+        "id": 276,
         "name": "YAŞAM YAYINCILIK RADYO VE TELEVİZYON A.Ş.",
         "license": "Uydu Tv",
         "license_type": "SD",
@@ -3025,7 +3036,7 @@
         "address": ""
     },
     {
-        "id": 276,
+        "id": 277,
         "name": "YAZ TV YAYINCILIK VE İLETİŞİM ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -3036,7 +3047,7 @@
         "address": ""
     },
     {
-        "id": 277,
+        "id": 278,
         "name": "YENİ RENKLER TELEVİZYON YAYINCILIK YAPIMCILIK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "SDHD",
@@ -3047,7 +3058,7 @@
         "address": ""
     },
     {
-        "id": 278,
+        "id": 279,
         "name": "YEŞİLYOL RADYO VE TELEVİZYON YAYINCILIK ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -3058,7 +3069,7 @@
         "address": ""
     },
     {
-        "id": 279,
+        "id": 280,
         "name": "",
         "license": "Uydu Tv",
         "license_type": "HD",
@@ -3069,7 +3080,7 @@
         "address": ""
     },
     {
-        "id": 280,
+        "id": 281,
         "name": "YÖNEL MEDYA TELEVİZYONCULUK ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "SD",
@@ -3080,7 +3091,7 @@
         "address": ""
     },
     {
-        "id": 281,
+        "id": 282,
         "name": "ZEOR MEDİA BASIN YAYIN PAZARLAMA ANONİM ŞİRKETİ",
         "license": "Uydu Tv",
         "license_type": "SD",
